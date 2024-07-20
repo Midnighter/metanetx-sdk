@@ -1,0 +1,27 @@
+{
+  "template": "https://github.com/Midnighter/cookiecutter-python-package",
+  "commit": "9f7f4138eb57135861937a5e1a6498ee83e712c6",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "full_name": "Moritz E. Beber",
+      "email": "midnighter@posteo.net",
+      "dev_platform": "GitHub",
+      "__dev_platform_url": "https://github.com",
+      "dev_platform_username": "Midnighter",
+      "project_name": "MetaNetX SDK",
+      "project_slug": "metanetx-sdk",
+      "project_module": "metanetx_sdk",
+      "project_short_description": "Parse and process information from MetaNetX for MIRIAM compatibility using the Identifiers.org namespaces.",
+      "license": "Apache-2.0",
+      "release_date": "2019-09-10",
+      "year": "2019",
+      "_extensions": [
+        "jinja2_time.TimeExtension",
+        "jinja2_strcase.StrcaseExtension"
+      ],
+      "_template": "https://github.com/Midnighter/cookiecutter-python-package"
+    }
+  },
+  "directory": null
+}
