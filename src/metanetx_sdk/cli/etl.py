@@ -66,6 +66,8 @@ def chem_prop(filename, output):
         mapping,
         transform.transform_chemical_properties,
     )
+    if tuple(int(t) for t in config.version.split(".")) >= (4, 3):
+
     logger.info("Complete.")
 
 

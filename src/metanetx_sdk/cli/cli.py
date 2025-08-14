@@ -58,8 +58,8 @@ def cli():
 )
 @click.option(
     "--version",
-    type=click.Choice(["4.2"]),
-    default="4.2",
+    type=click.Choice(["4.3"]),
+    default="4.3",
     show_default=True,
     help="The MetaNetX release version.",
 )
